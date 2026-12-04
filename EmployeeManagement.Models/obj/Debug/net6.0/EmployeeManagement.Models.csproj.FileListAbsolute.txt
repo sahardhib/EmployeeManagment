@@ -1,0 +1,12 @@
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\bin\Debug\net6.0\EmployeeManagement.Models.deps.json
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\bin\Debug\net6.0\EmployeeManagement.Models.dll
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\bin\Debug\net6.0\EmployeeManagement.Models.pdb
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\EmployeeManagement.Models.csproj.AssemblyReference.cache
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\EmployeeManagement.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\EmployeeManagement.Models.AssemblyInfoInputs.cache
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\EmployeeManagement.Models.AssemblyInfo.cs
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\EmployeeManagement.Models.csproj.CoreCompileInputs.cache
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\EmployeeManagement.Models.dll
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\refint\EmployeeManagement.Models.dll
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\EmployeeManagement.Models.pdb
+D:\Master2\.Net\les ateliers\tp\EmployeeManagment\EmployeeManagement.Models\obj\Debug\net6.0\ref\EmployeeManagement.Models.dll
